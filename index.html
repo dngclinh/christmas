@@ -1,10 +1,15 @@
 <!DOCTYPE html>
 <meta charset=utf-8>
-<meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name=theme-color content=#0a1d0f>
 <title>Merry Christmas</title>
+<meta name=description content="Chạm vào chiếc vớ để nhận quà Giáng sinh 🎄">
+<meta property=og:title content="Merry Christmas 🎄">
+<meta property=og:description content="Chạm vào chiếc vớ để nhận quà Giáng sinh">
+<link rel=icon href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
 <style>
-html,body{margin:0;height:100%;background:radial-gradient(#1f3f1f,#0a1d0f);overflow:hidden;font-family:"Times New Roman",Times,"Noto Serif",serif}
-svg{width:100%;height:100%;display:block;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{margin:0;height:100%;background:radial-gradient(#1f3f1f,#0a1d0f) fixed #0a1d0f;overflow:hidden;font-family:"Times New Roman",Times,"Noto Serif",serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+svg{width:100%;height:100%;display:block;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .t{animation:tw 3s infinite alternate}
 @keyframes tw{to{opacity:.15}}
 .c{cursor:pointer}
@@ -56,7 +61,6 @@ svg{width:100%;height:100%;display:block;-webkit-tap-highlight-color:transparent
 <rect x=-22 y=-16 width=66 height=100 fill=#0000 />
 </g>
 </defs>
-<rect width=500 height=800 fill=url(#bgd) />
 <g id=bg></g>
 <g fill=#8d8d3a opacity=.16><path d="M0 560L40 535L95 560V615L40 640L0 615Z" /><path d="M420 520L500 500V650L440 690L395 640Z" /><path d="M55 690L110 670L150 700L135 760L75 770L45 730Z" /></g>
 <g class=ss transform="translate(450 14)"><path d="M0 0L55-27" stroke=#9fd3ff stroke-width=2 stroke-linecap=round opacity=.7 /><circle r=3 fill=#fff /></g>
@@ -73,7 +77,7 @@ svg{width:100%;height:100%;display:block;-webkit-tap-highlight-color:transparent
 <g class=pp id=p0 transform="translate(142 722) rotate(-9)" onclick=op(0,this)><g class=pi><circle r=32 fill=#ffe9a0 opacity=.2 /><rect x=-20 y=-14 width=40 height=28 rx=2 fill=#fbf3dc stroke=#d9c58f /><path d="M-13-5H13M-13 1H13M-13 7H3" stroke=#c9b27a stroke-width=1.4 /><circle cx=12 cy=7 r=5 fill=#cf3a30 /></g></g>
 <g class=pp id=p1 transform="translate(442 722) rotate(8)" onclick=op(1,this)><g class=pi><circle r=32 fill=#ffe9a0 opacity=.2 /><rect x=-20 y=-14 width=40 height=28 rx=2 fill=#fbf3dc stroke=#d9c58f /><path d="M-13-5H13M-13 1H13M-13 7H3" stroke=#c9b27a stroke-width=1.4 /><circle cx=12 cy=7 r=5 fill=#cf3a30 /></g></g>
 <g id=sn></g>
-<text id=h x=250 y=788 text-anchor=middle font-size=13 fill=#f6e7b4 style="letter-spacing:2px">CHẠM VÀO CHIẾC VỚ ĐỂ NHẬN QUÀ 🧦</text>
+<text id=h x=250 y=788 text-anchor=middle font-size=17 fill=#f6e7b4 style="letter-spacing:1px">CHẠM VÀO CHIẾC VỚ ĐỂ NHẬN QUÀ 🧦</text>
 </svg>
 <div id=o onclick=cl()><div id=n><h2 id=a></h2><p id=w></p><small>chạm để đóng</small></div></div>
 <script>
