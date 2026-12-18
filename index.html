@@ -1,11 +1,12 @@
 <!DOCTYPE html>
+<html lang=en>
 <meta charset=utf-8>
 <meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name=theme-color content=#0b1a10>
 <title>Merry Christmas</title>
-<meta name=description content="Chạm vào chiếc vớ để nhận quà Giáng sinh 🎄">
+<meta name=description content="Tap a stocking to open your Christmas gift 🎄">
 <meta property=og:title content="Merry Christmas 🎄">
-<meta property=og:description content="Chạm vào chiếc vớ để nhận quà Giáng sinh">
+<meta property=og:description content="Tap a stocking to open your Christmas gift">
 <link rel=icon href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
 <style>
 html,body{margin:0;height:100%;background:radial-gradient(ellipse at 50% 45%,#22402a,#0f2214 60%,#081209) fixed #081209;overflow:hidden;font-family:"Times New Roman",Times,"Noto Serif",serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
@@ -38,7 +39,7 @@ html,body{margin:0;height:100%;background:radial-gradient(ellipse at 50% 45%,#22
 #o{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;opacity:0;transition:opacity .45s}
 #o.v{opacity:1}
 /* ---- thư tay ---- */
-#n{position:relative;width:min(86vw,360px);box-sizing:border-box;padding:88px 30px 26px;background:#f5ead0 repeating-linear-gradient(transparent 0 27px,#b89a6a2e 27px 28px);color:#4a2a1f;border:8px solid #a3211f;border-image:repeating-linear-gradient(-45deg,#a3211f 0 9px,#f5ead0 9px 14px,#2f5a3a 14px 23px,#f5ead0 23px 28px) 8;box-shadow:0 22px 70px #000d,inset 0 0 50px #b8925a44;text-align:center;font-style:italic;transform:var(--t);transition:transform .65s cubic-bezier(.2,.9,.25,1.08)}
+#n{position:relative;width:min(88vw,380px);max-height:calc(100% - 24px);overflow-y:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box;padding:84px 22px 20px;background:#f5ead0 repeating-linear-gradient(transparent 0 27px,#b89a6a2e 27px 28px);color:#4a2a1f;border:8px solid #a3211f;border-image:repeating-linear-gradient(-45deg,#a3211f 0 9px,#f5ead0 9px 14px,#2f5a3a 14px 23px,#f5ead0 23px 28px) 8;box-shadow:0 22px 70px #000d,inset 0 0 50px #b8925a44;text-align:center;font-style:italic;transform:var(--t);transition:transform .65s cubic-bezier(.2,.9,.25,1.08)}
 #n::before{content:"";position:absolute;inset:5px;border:3px double #c9a24aaa;pointer-events:none}
 #o.v #n{transform:none}
 #n i{position:absolute;display:block;line-height:0}
@@ -48,10 +49,24 @@ html,body{margin:0;height:100%;background:radial-gradient(ellipse at 50% 45%,#22
 #n .cn{width:76px}
 #n .c1{top:6px;left:6px}
 #n .c2{bottom:6px;right:6px;transform:rotate(180deg)}
-#n .dv{position:static;width:150px;margin:0 auto 14px}
-#n h2{margin:0 0 10px;font-size:25px;color:#9e1c1c}
-#n p{margin:0 0 16px;font-size:18px;line-height:1.6}
+#n .dv{position:static;width:150px;margin:0 auto 12px}
+#n h2{margin:0 0 8px;font-size:clamp(20px,6vw,25px);line-height:1.25;color:#9e1c1c}
 #n small{display:block;opacity:.55;font-size:12px;margin-top:6px}
+#n .sc{font-family:"Snell Roundhand","Segoe Script","Brush Script MT","Dancing Script",cursive;font-style:normal}
+#n .to{text-align:left;font-size:clamp(21px,6.2vw,25px);margin:0 0 4px}
+#n .bd{text-align:left;font-size:clamp(15px,4.3vw,17px);line-height:1.6;margin:0 0 12px}
+#n .sg{text-align:right;font-size:clamp(15px,4.3vw,17px);margin:0}
+#n .fr{text-align:right;font-size:clamp(25px,7.5vw,31px);color:#9e1c1c;margin:0 6px 4px 0;line-height:1.25}
+/* thư 2: bài thơ */
+#n.pz{border-image:repeating-linear-gradient(-45deg,#2f5a3a 0 9px,#f5ead0 9px 14px,#c9a24a 14px 23px,#f5ead0 23px 28px) 8}
+#n.pz h2{font-size:30px;letter-spacing:10px;font-style:normal;margin-bottom:4px}
+#n .po{position:relative;margin:0 0 10px;font-size:clamp(14.5px,4.1vw,17px);line-height:1.45}
+#n .po div{margin:0 0 9px;text-wrap:balance}
+#n .po div::first-letter{color:#9e1c1c;font-weight:bold;font-size:1.3em}
+#n .wm{top:50%;left:50%;width:170px;transform:translate(-50%,-50%);opacity:.09}
+#n .d2{width:110px;margin:0 auto 8px;line-height:0}
+#n .d2 svg{width:100%;height:auto}
+#n .ho{color:#9e1c1c;font-weight:bold;font-style:normal;font-size:clamp(16px,4.8vw,19px);line-height:1.35;margin:0 0 4px;text-wrap:balance}
 </style>
 <svg id=v viewBox="0 0 500 800" preserveAspectRatio="xMidYMid meet">
 <defs>
@@ -115,7 +130,7 @@ html,body{margin:0;height:100%;background:radial-gradient(ellipse at 50% 45%,#22
 <g class=pp id=p0 transform="translate(142 722) rotate(-9)" onclick=op(0,this)><g class=pi><use href=#ev /></g></g>
 <g class=pp id=p1 transform="translate(442 722) rotate(8)" onclick=op(1,this)><g class=pi><use href=#ev /></g></g>
 <g id=sn></g>
-<text id=h x=250 y=788 text-anchor=middle font-size=17 fill=#efe0b8 style="letter-spacing:1px">CHẠM VÀO CHIẾC VỚ ĐỂ NHẬN QUÀ 🧦</text>
+<text id=h x=250 y=788 text-anchor=middle font-size=17 fill=#efe0b8 style="letter-spacing:1px">TAP A STOCKING TO OPEN YOUR GIFT 🧦</text>
 <defs><g id=ev>
 <circle r=31 fill=#ffdf94 opacity=.22 />
 <rect x=-20 y=-14 width=40 height=28 rx=1.5 fill=#f5ead0 stroke=#b89a5e />
@@ -124,12 +139,20 @@ html,body{margin:0;height:100%;background:radial-gradient(ellipse at 50% 45%,#22
 <circle cy=2 r=5.2 fill=#9e1c1c /><circle cy=2 r=3.2 fill=none stroke=#d0574a stroke-width=.8 />
 </g></defs>
 </svg>
-<div id=o onclick=cl()><div id=n><i class="cn c1"></i><i class="cn c2"></i><i class=pm></i><i class=st></i><h2 id=a></h2><i class=dv></i><p id=w></p><small>chạm để đóng</small></div></div>
+<div id=o onclick=cl()><div id=n><i class="cn c1"></i><i class="cn c2"></i><i class=pm></i><i class=st></i><h2 id=a></h2><i class=dv></i><div id=b></div><small>tap to close</small></div></div>
 <script>
-// ====== LỜI CHÚC: sửa nội dung ở đây ======
+// ====== NỘI DUNG 2 LÁ THƯ: sửa ở đây ======
 const W=[
-["Giáng sinh an lành! 🎄","Chúc bạn một mùa Noel ấm áp, bình yên."],
-["Năm mới vui vẻ! ✨","Chúc bạn thật nhiều sức khỏe và niềm vui!"]
+{ // thư 1 (vớ đỏ)
+title:"Merry Christmas & Happy New Year",
+to:"Dear Letter,",
+body:["May your Christmas sparkle with joy, your heart be filled with love, and your days be full of laughter. Wishing you a wonderful holiday season and a bright New Year filled with happiness, beautiful moments, and dreams come true!"],
+sign:"With lots of love,",
+from:"XXX"},
+{ // thư 2 (vớ kem): bài thơ
+title:"🎄✨🎁",
+poem:["An iPhone 18? A dream come true,","But my bank account said, “Not for you!”","So here's a cable, the best I can do,","Now manifest the phone. I'm rooting for you!"],
+end:"🎅 Ho Ho Ho! Merry Christmas! ❤️"}
 ];
 // ==========================================
 const $=i=>document.getElementById(i),R=Math.random,C=256;
@@ -185,17 +208,22 @@ s='';for(i=0;i<26;i++)s+=`<circle class=n cx=${R()*500|0} cy=-10 r=${1+R()*1.8} 
 $('sn').innerHTML=s;
 // trang trí thư: tem, dấu bưu điện, cành thông góc, hoa văn
 const X='xmlns="http://www.w3.org/2000/svg"',q=c=>document.querySelector('#n .'+c);
-s=`<svg ${X} viewBox="0 0 62 74"><rect width=62 height=74 fill=#fffaf0 />`;
-for(i=3.5;i<62;i+=7)s+=`<circle cx=${i} r=2.6 fill=#f5ead0 /><circle cx=${i} cy=74 r=2.6 fill=#f5ead0 />`;
-for(i=3.5;i<74;i+=7)s+=`<circle cy=${i} r=2.6 fill=#f5ead0 /><circle cx=62 cy=${i} r=2.6 fill=#f5ead0 />`;
-s+=`<rect x=6 y=6 width=50 height=62 fill=#8e1f1d /><rect x=9 y=9 width=44 height=56 fill=none stroke=#e9cf8f stroke-width=.8 />
-<path d="M31 18L41 32H35L44 45H18L27 32H21Z" fill=#2f5a3a /><rect x=29 y=45 width=4 height=5 fill=#7a5232 /><circle cx=31 cy=17 r=2.4 fill=#e9cf8f />
-<circle cx=26 cy=33 r=1.4 fill=#e9cf8f /><circle cx=35 cy=39 r=1.4 fill=#e9cf8f /><circle cx=28 cy=41 r=1.2 fill=#f5ead0 />
-<text x=31 y=60 text-anchor=middle font-size=8 fill=#f5ead0 font-family=serif style="letter-spacing:1.5px">NOEL</text><text x=12 y=16 font-size=6 fill=#e9cf8f font-family=serif>2026</text></svg>`;
-q('st').innerHTML=s;
+const STP=(bg,art,word)=>{let s=`<svg ${X} viewBox="0 0 62 74"><rect width=62 height=74 fill=#fffaf0 />`;
+for(let i=3.5;i<62;i+=7)s+=`<circle cx=${i} r=2.6 fill=#f5ead0 /><circle cx=${i} cy=74 r=2.6 fill=#f5ead0 />`;
+for(let i=3.5;i<74;i+=7)s+=`<circle cy=${i} r=2.6 fill=#f5ead0 /><circle cx=62 cy=${i} r=2.6 fill=#f5ead0 />`;
+return s+`<rect x=6 y=6 width=50 height=62 fill=${bg} /><rect x=9 y=9 width=44 height=56 fill=none stroke=#e9cf8f stroke-width=.8 />${art}
+<text x=31 y=60 text-anchor=middle font-size=${word.length>6?6.2:8} fill=#f5ead0 font-family=serif style="letter-spacing:1.2px">${word}</text><text x=12 y=16 font-size=6 fill=#e9cf8f font-family=serif>2026</text></svg>`};
+const ST=[STP('#8e1f1d',`<path d="M31 18L41 32H35L44 45H18L27 32H21Z" fill=#2f5a3a /><rect x=29 y=45 width=4 height=5 fill=#7a5232 /><circle cx=31 cy=17 r=2.4 fill=#e9cf8f />
+<circle cx=26 cy=33 r=1.4 fill=#e9cf8f /><circle cx=35 cy=39 r=1.4 fill=#e9cf8f /><circle cx=28 cy=41 r=1.2 fill=#f5ead0 />`,'NOEL'),
+STP('#2f5a3a',`<rect x=19 y=30 width=24 height=18 fill=#a3211f /><rect x=17 y=25 width=28 height=6 fill=#c0392b /><rect x=29 y=25 width=4 height=23 fill=#e9cf8f />
+<path d="M31 25C24 17 20 25 31 25ZM31 25C38 17 42 25 31 25Z" fill=#e9cf8f /><circle cx=16 cy=20 r=1.2 fill=#f5ead0 /><circle cx=47 cy=22 r=1.2 fill=#f5ead0 /><circle cx=45 cy=14 r=.9 fill=#f5ead0 />`,'HO HO HO')];
+// bông tuyết mờ làm nền cho bài thơ, hoa văn nhỏ
+let sf='';for(i=0;i<6;i++)sf+=`<g transform="rotate(${i*60})"><path d="M0 0V-44M0-16l-9-9M0-16l9-9M0-30l-7-7M0-30l7-7" /></g>`;
+const SF=`<svg ${X} viewBox="-50 -50 100 100" fill=none stroke=#2f5a3a stroke-width=3 stroke-linecap=round>${sf}<circle r=5 /></svg>`;
+const DV2=`<svg ${X} viewBox="0 0 110 14"><path d="M4 7H40M70 7H106" stroke=#c9a24a stroke-width=1 /><path d="M55 1l1.6 4.4H61l-3.6 2.8 1.4 4.6L55 10l-3.8 2.8 1.4-4.6L49 5.4h4.4Z" fill=#c9a24a /><circle cx=44 cy=7 r=1.6 fill=#a3211f /><circle cx=66 cy=7 r=1.6 fill=#a3211f /></svg>`;
 q('pm').innerHTML=`<svg ${X} viewBox="0 0 120 60" fill=none stroke=#4b3a2e><circle cx=30 cy=30 r=25 stroke-width=1.6 /><circle cx=30 cy=30 r=17.5 stroke-width=.8 />
-<path id=pmc d="M30 30m-21 0a21 21 0 1 1 42 0a21 21 0 1 1-42 0" stroke=none /><text font-size=5.4 fill=#4b3a2e stroke=none font-family=serif style="letter-spacing:.6px"><textPath href=#pmc>GIÁNG SINH ✦ BƯU ĐIỆN ✦ 2026 ✦</textPath></text>
-<text x=30 y=31 text-anchor=middle font-size=11 fill=#4b3a2e stroke=none font-family=serif font-weight=bold>24</text><text x=30 y=40 text-anchor=middle font-size=7 fill=#4b3a2e stroke=none font-family=serif>XII</text>
+<path id=pmc d="M30 30m-21 0a21 21 0 1 1 42 0a21 21 0 1 1-42 0" stroke=none /><text font-size=5.4 fill=#4b3a2e stroke=none font-family=serif style="letter-spacing:.6px"><textPath href=#pmc>CHRISTMAS POST ✦ 2026 ✦ NORTH POLE ✦</textPath></text>
+<text x=30 y=31 text-anchor=middle font-size=11 fill=#4b3a2e stroke=none font-family=serif font-weight=bold>24</text><text x=30 y=40 text-anchor=middle font-size=7 fill=#4b3a2e stroke=none font-family=serif>DEC</text>
 <path d="M58 20q7.5-5 15 0t15 0t15 0t15 0M58 27q7.5-5 15 0t15 0t15 0t15 0M58 34q7.5-5 15 0t15 0t15 0t15 0M58 41q7.5-5 15 0t15 0t15 0t15 0" stroke-width=1.3 /></svg>`;
 s=`<svg ${X} viewBox="0 0 80 60"><path d="M2 8Q32 14 70 6" stroke=#5a3b22 stroke-width=1.6 fill=none />`;
 let nd='';for(i=0;i<26;i++){let t=i/25,x=2+68*t,y=8+6*Math.sin(t*Math.PI)-2*t;nd+=`M${x.toFixed(1)} ${y.toFixed(1)}l${(3+Q()*3).toFixed(1)} ${i%2?-6:6}`}
@@ -207,10 +235,13 @@ q('c1').innerHTML=q('c2').innerHTML=s;
 q('dv').innerHTML=`<svg ${X} viewBox="0 0 150 16" fill=none stroke=#c9a24a stroke-width=1.1 stroke-linecap=round><path d="M6 8H58M92 8H144" /><path d="M58 8q6-7 11-1M92 8q-6-7-11-1" /><path d="M75 2l6 6-6 6-6-6Z" fill=#a3211f stroke=none /><circle cx=3 cy=8 r=1.6 fill=#c9a24a stroke=none /><circle cx=147 cy=8 r=1.6 fill=#c9a24a stroke=none /></svg>`;
 // tương tác
 const h=$('h'),d=[0,0];
-function dr(k){let g=$('k'+k);if(g.classList.contains('f'))return;g.classList.add('f');setTimeout(()=>{$('p'+k).classList.add('o');h.textContent='CHẠM VÀO LÁ THƯ ✉'},1300)}
+function dr(k){let g=$('k'+k);if(g.classList.contains('f'))return;g.classList.add('f');setTimeout(()=>{$('p'+k).classList.add('o');h.textContent='TAP THE LETTER ✉'},1300)}
 function op(k,e){let r=e.getBoundingClientRect(),n=$('n'),o=$('o');
 n.style.setProperty('--t',`translate(${r.x+r.width/2-innerWidth/2}px,${r.y+r.height/2-innerHeight/2}px) scale(.1) rotate(-12deg)`);
-$('a').textContent=W[k][0];$('w').textContent=W[k][1];
+let L=W[k],b=$('b');n.className=L.poem?'pz':'';n.scrollTop=0;$('a').textContent=L.title;q('st').innerHTML=ST[k%2];b.textContent='';
+const add=(c,t,p=b)=>{let x=document.createElement('div');x.className=c;x.textContent=t;p.appendChild(x);return x};
+if(L.poem){let po=add('po','');po.innerHTML=`<i class=wm>${SF}</i>`;L.poem.forEach(t=>add('',t,po));add('d2','').innerHTML=DV2;add('ho',L.end)}
+else{add('to sc',L.to);L.body.forEach(t=>add('bd',t));add('sg',L.sign);add('fr sc',L.from)}
 o.style.display='flex';o.offsetWidth;o.classList.add('v');d[k]=1}
-function cl(){let o=$('o');o.classList.remove('v');setTimeout(()=>{o.style.display='none';if(d[0]&&d[1])h.textContent='🎄 GIÁNG SINH VUI VẺ 🎄'},450)}
+function cl(){let o=$('o');o.classList.remove('v');setTimeout(()=>{o.style.display='none';if(d[0]&&d[1])h.textContent='🎄 HAPPY HOLIDAYS 🎄'},450)}
 </script>
