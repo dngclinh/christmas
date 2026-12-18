@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Merry Christmas</title>
+<style>
+html,body{margin:0;height:100%;background:radial-gradient(#1f3f1f,#0a1d0f);overflow:hidden;font-family:"Times New Roman",Times,"Noto Serif",serif}
+svg{width:100%;height:100%;display:block;-webkit-tap-highlight-color:transparent;user-select:none}
+.t{animation:tw 3s infinite alternate}
+@keyframes tw{to{opacity:.15}}
+.c{cursor:pointer}
+.k{animation:sw 3.4s ease-in-out infinite}
+@keyframes sw{50%{transform:rotate(5deg)}}
+.k.f{animation:fl 1.5s forwards;pointer-events:none}
+@keyframes fl{
+0%{transform:none}
+9%{transform:rotate(-18deg)}
+18%{transform:rotate(14deg)}
+27%{transform:rotate(-9deg);animation-timing-function:ease-in}
+72%{transform:translate(var(--x),var(--y)) rotate(var(--r));animation-timing-function:ease-out}
+84%{transform:translate(var(--x),calc(var(--y) - 24px)) rotate(var(--r));animation-timing-function:ease-in}
+100%{transform:translate(var(--x),var(--y)) rotate(var(--r))}}
+.pp{pointer-events:none}
+.pi{opacity:0}
+.pp.o{pointer-events:auto;cursor:pointer}
+.o .pi{animation:pop .7s forwards,bob 1.8s .7s infinite ease-in-out}
+@keyframes pop{from{opacity:0;transform:translate(-16px,0) scale(.2)}to{opacity:1;transform:translate(24px,0) scale(1)}}
+@keyframes bob{0%,100%{opacity:1;transform:translate(24px,0) scale(1)}50%{opacity:1;transform:translate(24px,-5px) scale(1.09)}}
+.n{animation:sn linear infinite}
+@keyframes sn{to{transform:translateY(830px)}}
+.ss{animation:sh 8s infinite}
+@keyframes sh{0%{transform:translate(0,0);opacity:0}4%{opacity:1}30%{transform:translate(-280px,140px);opacity:0}100%{transform:translate(-280px,140px);opacity:0}}
+#h{animation:tw 1.6s infinite alternate}
+#o{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;opacity:0;transition:opacity .45s}
+#o.v{opacity:1}
+#n{width:min(84vw,350px);box-sizing:border-box;padding:34px 26px 26px;background:linear-gradient(#fcf5de,#f0e1b8);color:#5a2a22;border-radius:6px;box-shadow:0 20px 70px #000c,inset 0 0 40px #c9a95d55;text-align:center;font-style:italic;transform:var(--t);transition:transform .65s cubic-bezier(.2,.9,.25,1.08)}
+#o.v #n{transform:none}
+#n h2{margin:0 0 14px;font-size:24px;color:#b3261e}
+#n p{margin:0 0 16px;font-size:18px;line-height:1.6}
+#n small{display:block;opacity:.55;font-size:12px;margin-top:6px}
+</style>
+<svg id=v viewBox="0 0 500 800" preserveAspectRatio="xMidYMid meet">
+<defs>
+<radialGradient id=bgd cx=50% cy=45% r=75%><stop offset=0 stop-color=#1f3f1f /><stop offset=1 stop-color=#0a1d0f /></radialGradient>
+<radialGradient id=gl><stop offset=0 stop-color=#ffe9a0 stop-opacity=.35 /><stop offset=1 stop-color=#ffe9a0 stop-opacity=0 /></radialGradient>
+<linearGradient id=tg gradientUnits=userSpaceOnUse x1=0 y1=350 x2=0 y2=660><stop offset=0 stop-color=#3fa56d /><stop offset=1 stop-color=#1d6b42 /></linearGradient>
+<pattern id=dg width=9 height=9 patternUnits=userSpaceOnUse><rect width=9 height=9 fill=#7ec88a /><circle cx=4.5 cy=4.5 r=1.5 fill=#d4f0c8 /></pattern>
+<pattern id=dr width=10 height=10 patternUnits=userSpaceOnUse patternTransform=rotate(-55)><rect width=10 height=10 fill=#d9453b /><rect width=10 height=3 fill=#f6cbbc /></pattern>
+<path id=sp d="M0-6Q0 0 6 0Q0 0 0 6Q0 0-6 0Q0 0 0-6Z" fill=#fff />
+<g id=sk>
+<rect x=-9 y=-9 width=17 height=16 rx=1 fill=#fbf3dc transform=rotate(-9) /><path d="M-6-4H5" stroke=#c33 />
+<path d="M-13 10H13V46Q13 55 22 57Q38 61 38 70Q38 78 28 78H-4Q-13 78 -13 68Z" fill=var(--c) />
+<rect x=-13 y=25 width=26 height=5 fill=#fff opacity=.45 />
+<ellipse cx=-5 cy=69 rx=7 ry=7 fill=#fff opacity=.85 /><ellipse cx=29 cy=70 rx=8 ry=8 fill=#fff opacity=.85 />
+<rect x=-16 y=0 width=32 height=13 rx=4 fill=#fff />
+<path d="M-6 1Q0-14 6 1" stroke=#e9c46a stroke-width=2 fill=none />
+<rect x=-22 y=-16 width=66 height=100 fill=#0000 />
+</g>
+</defs>
+<rect width=500 height=800 fill=url(#bgd) />
+<g id=bg></g>
+<g fill=#8d8d3a opacity=.16><path d="M0 560L40 535L95 560V615L40 640L0 615Z" /><path d="M420 520L500 500V650L440 690L395 640Z" /><path d="M55 690L110 670L150 700L135 760L75 770L45 730Z" /></g>
+<g class=ss transform="translate(450 14)"><path d="M0 0L55-27" stroke=#9fd3ff stroke-width=2 stroke-linecap=round opacity=.7 /><circle r=3 fill=#fff /></g>
+<text x=250 y=96 text-anchor=middle font-size=38 font-style=italic fill=#f6e7b4 style="letter-spacing:1px">Merry Christmas</text>
+<g id=bn></g>
+<ellipse cx=262 cy=470 rx=170 ry=290 fill=url(#gl) />
+<ellipse cx=250 cy=746 rx=165 ry=14 fill=#d9d79a opacity=.72 />
+<path d="M232 630H284V740H232Z" fill=#c79a72 /><path d="M262 630H284V740H262Z" fill=#a97d57 opacity=.5 />
+<g id=tr></g>
+<g id=sa></g>
+<g transform="translate(262 708)"><rect width=92 height=48 rx=3 fill=#1f7a56 /><rect x=-3 width=98 height=13 rx=2 fill=#27936a /><rect x=40 width=12 height=48 fill=#c8372d /><ellipse cx=35 cy=-6 rx=14 ry=8 fill=#d83c31 transform="rotate(-22 35 -6)" /><ellipse cx=57 cy=-6 rx=14 ry=8 fill=#d83c31 transform="rotate(22 57 -6)" /><circle cx=46 cy=-3 r=5 fill=#b82a22 /></g>
+<g transform="translate(186 526)"><g class="k c" id=k0 style="--x:-46px;--y:196px;--r:87deg;--c:#d6323a" onclick=dr(0)><use href=#sk /></g></g>
+<g transform="translate(320 470)"><g class="k c" id=k1 style="--x:120px;--y:252px;--r:94deg;--c:#eab43e" onclick=dr(1)><use href=#sk /></g></g>
+<g class=pp id=p0 transform="translate(142 722) rotate(-9)" onclick=op(0,this)><g class=pi><circle r=32 fill=#ffe9a0 opacity=.2 /><rect x=-20 y=-14 width=40 height=28 rx=2 fill=#fbf3dc stroke=#d9c58f /><path d="M-13-5H13M-13 1H13M-13 7H3" stroke=#c9b27a stroke-width=1.4 /><circle cx=12 cy=7 r=5 fill=#cf3a30 /></g></g>
+<g class=pp id=p1 transform="translate(442 722) rotate(8)" onclick=op(1,this)><g class=pi><circle r=32 fill=#ffe9a0 opacity=.2 /><rect x=-20 y=-14 width=40 height=28 rx=2 fill=#fbf3dc stroke=#d9c58f /><path d="M-13-5H13M-13 1H13M-13 7H3" stroke=#c9b27a stroke-width=1.4 /><circle cx=12 cy=7 r=5 fill=#cf3a30 /></g></g>
+<g id=sn></g>
+<text id=h x=250 y=788 text-anchor=middle font-size=13 fill=#f6e7b4 style="letter-spacing:2px">CHẠM VÀO CHIẾC VỚ ĐỂ NHẬN QUÀ 🧦</text>
+</svg>
+<div id=o onclick=cl()><div id=n><h2 id=a></h2><p id=w></p><small>chạm để đóng</small></div></div>
+<script>
+// ====== LỜI CHÚC: sửa nội dung ở đây ======
+const W=[
+["Giáng sinh an lành! 🎄","Chúc bạn một mùa Noel ấm áp, bình yên."],
+["Năm mới vui vẻ! ✨","Chúc bạn thật nhiều sức khỏe và niềm vui!"]
+];
+// ==========================================
+const $=i=>document.getElementById(i),R=Math.random,C=256;
+let s='',i;
+for(i=0;i<75;i++)s+=`<circle class=t cx=${R()*500|0} cy=${R()*750|0} r=${.4+R()*1} fill=#fff style="animation-duration:${2+R()*3}s;animation-delay:-${R()*4}s" />`;
+[[275,140],[62,235],[128,338],[55,483],[322,378],[200,688],[385,590],[246,722],[430,120],[110,120]].map(([x,y],j)=>s+=`<use href=#sp x=${x} y=${y} class=t style="animation-delay:-${j*.7}s" />`);
+$('bg').innerHTML=s;
+// dây cờ
+function B(x0,y0,cx,cy,x1,y1,n){let o=`<path d="M${x0} ${y0}Q${cx} ${cy} ${x1} ${y1}" stroke=#e8dfb5 fill=none stroke-width=1.2 opacity=.85 />`;
+for(let k=0;k<n;k++){let t=(k+.5)/n,u=1-t,x=u*u*x0+2*u*t*cx+t*t*x1,y=u*u*y0+2*u*t*cy+t*t*y1,a=Math.atan2(2*u*(cy-y0)+2*t*(y1-cy),2*u*(cx-x0)+2*t*(x1-cx))*57.3;
+o+=`<path d="M-15 0H15L0 46Z" fill=url(#${k%2?'dr':'dg'}) transform="translate(${x} ${y}) rotate(${a})" />`}return o}
+$('bn').innerHTML=B(-10,176,240,218,510,132,13)+B(-10,198,250,290,510,262,13);
+// cây thông
+const L=[[352,432,54,3],[398,495,86,4],[448,558,114,5],[502,622,142,6],[560,656,140,6]];
+function T(t,b,w,n){let d=`M${C} ${t}Q${C+w*.3} ${t+(b-t)*.5} ${C+w} ${b}`;
+for(let j=1;j<=n;j++)d+=`Q${C+w-2*w*(j-.5)/n} ${b-24} ${C+w-2*w*j/n} ${b+(j%2?6:-2)}`;
+return d+`Q${C-w*.3} ${t+(b-t)*.5} ${C} ${t}Z`}
+s=`<path d="M150 640L${C} 600L362 640L${C} 670Z" fill=#e8c68f opacity=.8 />`;
+L.slice().reverse().map(([t,b,w,n])=>s+=`<path d="${T(t,b,w,n)}" fill=url(#tg) stroke=#14552f stroke-width=1.2 stroke-linejoin=round />`);
+L.map(([t,b,w],j)=>{let y0=t+(b-t)*.6,xa=C-w*.58,xb=C+w*.58,m=3+j;
+s+=`<path d="M${xa} ${y0}Q${C} ${y0+38} ${xb} ${y0}" stroke=#0d3a20 fill=none opacity=.5 />`;
+for(let k=0;k<m;k++){let q=(k+.5)/m,u=1-q,x=u*u*xa+2*u*q*C+q*q*xb,y=u*u*y0+2*u*q*(y0+38)+q*q*y0;
+s+=k%2?`<path d="M${x} ${y}v6" stroke=#d9c37a /><circle cx=${x} cy=${y+10} r=4.6 fill=#d4322c /><circle cx=${x-1.5} cy=${y+8.5} r=1.2 fill=#fff opacity=.8 />`
+:`<circle class=t cx=${x} cy=${y+1} r=8 fill=#ffe9a0 opacity=.3 style="animation-delay:-${R()*3}s" /><circle cx=${x} cy=${y+1} r=2.8 fill=#fff4c2 />`}});
+let p='';for(i=0;i<10;i++){let a=i*Math.PI/5-Math.PI/2,r=i%2?12:28;p+=`${C+r*Math.cos(a)} ${330+r*Math.sin(a)} `}
+s+=`<circle cx=${C} cy=330 r=48 fill=url(#gl) /><polygon points="${p}" fill=#ffd96b stroke=#ffd96b stroke-width=5 stroke-linejoin=round />`;
+$('tr').innerHTML=s;
+// tuyết
+s='';for(i=0;i<26;i++)s+=`<circle class=n cx=${R()*500|0} cy=-10 r=${1+R()*1.8} fill=#fff opacity=${.35+R()*.4} style="animation-duration:${9+R()*10}s;animation-delay:-${R()*18}s" />`;
+$('sn').innerHTML=s;
+// tương tác
+const h=$('h'),d=[0,0];
+function dr(k){let g=$('k'+k);if(g.classList.contains('f'))return;g.classList.add('f');setTimeout(()=>{$('p'+k).classList.add('o');h.textContent='CHẠM VÀO MẢNH GIẤY ✉'},1300)}
+function op(k,e){let r=e.getBoundingClientRect(),n=$('n'),o=$('o');
+n.style.setProperty('--t',`translate(${r.x+r.width/2-innerWidth/2}px,${r.y+r.height/2-innerHeight/2}px) scale(.1) rotate(-12deg)`);
+$('a').textContent=W[k][0];$('w').textContent=W[k][1];
+o.style.display='flex';o.offsetWidth;o.classList.add('v');d[k]=1}
+function cl(){let o=$('o');o.classList.remove('v');setTimeout(()=>{o.style.display='none';if(d[0]&&d[1])h.textContent='🎄 GIÁNG SINH VUI VẺ 🎄'},450)}
+</script>
