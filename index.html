@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <meta charset=utf-8>
 <meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name=theme-color content=#0a1d0f>
+<meta name=theme-color content=#0b1a10>
 <title>Merry Christmas</title>
 <meta name=description content="Chạm vào chiếc vớ để nhận quà Giáng sinh 🎄">
 <meta property=og:title content="Merry Christmas 🎄">
 <meta property=og:description content="Chạm vào chiếc vớ để nhận quà Giáng sinh">
 <link rel=icon href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
 <style>
-html,body{margin:0;height:100%;background:radial-gradient(#1f3f1f,#0a1d0f) fixed #0a1d0f;overflow:hidden;font-family:"Times New Roman",Times,"Noto Serif",serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
-svg{width:100%;height:100%;display:block;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+html,body{margin:0;height:100%;background:radial-gradient(ellipse at 50% 45%,#22402a,#0f2214 60%,#081209) fixed #081209;overflow:hidden;font-family:"Times New Roman",Times,"Noto Serif",serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+#v{width:100%;height:100%;display:block;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .t{animation:tw 3s infinite alternate}
 @keyframes tw{to{opacity:.15}}
 .c{cursor:pointer}
@@ -35,51 +35,96 @@ svg{width:100%;height:100%;display:block;-webkit-tap-highlight-color:transparent
 .ss{animation:sh 8s infinite}
 @keyframes sh{0%{transform:translate(0,0);opacity:0}4%{opacity:1}30%{transform:translate(-280px,140px);opacity:0}100%{transform:translate(-280px,140px);opacity:0}}
 #h{animation:tw 1.6s infinite alternate}
-#o{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;opacity:0;transition:opacity .45s}
+#o{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;opacity:0;transition:opacity .45s}
 #o.v{opacity:1}
-#n{width:min(84vw,350px);box-sizing:border-box;padding:34px 26px 26px;background:linear-gradient(#fcf5de,#f0e1b8);color:#5a2a22;border-radius:6px;box-shadow:0 20px 70px #000c,inset 0 0 40px #c9a95d55;text-align:center;font-style:italic;transform:var(--t);transition:transform .65s cubic-bezier(.2,.9,.25,1.08)}
+/* ---- thư tay ---- */
+#n{position:relative;width:min(86vw,360px);box-sizing:border-box;padding:88px 30px 26px;background:#f5ead0 repeating-linear-gradient(transparent 0 27px,#b89a6a2e 27px 28px);color:#4a2a1f;border:8px solid #a3211f;border-image:repeating-linear-gradient(-45deg,#a3211f 0 9px,#f5ead0 9px 14px,#2f5a3a 14px 23px,#f5ead0 23px 28px) 8;box-shadow:0 22px 70px #000d,inset 0 0 50px #b8925a44;text-align:center;font-style:italic;transform:var(--t);transition:transform .65s cubic-bezier(.2,.9,.25,1.08)}
+#n::before{content:"";position:absolute;inset:5px;border:3px double #c9a24aaa;pointer-events:none}
 #o.v #n{transform:none}
-#n h2{margin:0 0 14px;font-size:24px;color:#b3261e}
+#n i{position:absolute;display:block;line-height:0}
+#n i svg{width:100%;height:auto;display:block}
+#n .st{top:12px;right:14px;width:58px;transform:rotate(5deg);filter:drop-shadow(0 1px 1.5px #0004)}
+#n .pm{top:18px;right:40px;width:104px;opacity:.62;transform:rotate(-9deg)}
+#n .cn{width:76px}
+#n .c1{top:6px;left:6px}
+#n .c2{bottom:6px;right:6px;transform:rotate(180deg)}
+#n .dv{position:static;width:150px;margin:0 auto 14px}
+#n h2{margin:0 0 10px;font-size:25px;color:#9e1c1c}
 #n p{margin:0 0 16px;font-size:18px;line-height:1.6}
 #n small{display:block;opacity:.55;font-size:12px;margin-top:6px}
 </style>
 <svg id=v viewBox="0 0 500 800" preserveAspectRatio="xMidYMid meet">
 <defs>
-<radialGradient id=bgd cx=50% cy=45% r=75%><stop offset=0 stop-color=#1f3f1f /><stop offset=1 stop-color=#0a1d0f /></radialGradient>
-<radialGradient id=gl><stop offset=0 stop-color=#ffe9a0 stop-opacity=.35 /><stop offset=1 stop-color=#ffe9a0 stop-opacity=0 /></radialGradient>
-<linearGradient id=tg gradientUnits=userSpaceOnUse x1=0 y1=350 x2=0 y2=660><stop offset=0 stop-color=#3fa56d /><stop offset=1 stop-color=#1d6b42 /></linearGradient>
-<pattern id=dg width=9 height=9 patternUnits=userSpaceOnUse><rect width=9 height=9 fill=#7ec88a /><circle cx=4.5 cy=4.5 r=1.5 fill=#d4f0c8 /></pattern>
-<pattern id=dr width=10 height=10 patternUnits=userSpaceOnUse patternTransform=rotate(-55)><rect width=10 height=10 fill=#d9453b /><rect width=10 height=3 fill=#f6cbbc /></pattern>
+<radialGradient id=gl><stop offset=0 stop-color=#ffdf94 stop-opacity=.32 /><stop offset=1 stop-color=#ffdf94 stop-opacity=0 /></radialGradient>
+<linearGradient id=gold x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color=#f8e5a6 /><stop offset=.55 stop-color=#d6aa4c /><stop offset=1 stop-color=#a8782a /></linearGradient>
+<linearGradient id=tg gradientUnits=userSpaceOnUse x1=90 y1=0 x2=420 y2=0><stop offset=0 stop-color=#5a8a4c /><stop offset=.45 stop-color=#356236 /><stop offset=1 stop-color=#1b3a20 /></linearGradient>
+<linearGradient id=trk x1=0 x2=1><stop offset=0 stop-color=#8a5d38 /><stop offset=1 stop-color=#4a2f1b /></linearGradient>
+<linearGradient id=gsh x1=0 x2=1><stop offset=.55 stop-color=#000 stop-opacity=0 /><stop offset=1 stop-color=#000 stop-opacity=.3 /></linearGradient>
+<linearGradient id=sks x1=0 x2=1><stop offset=.4 stop-color=#000 stop-opacity=0 /><stop offset=1 stop-color=#000 stop-opacity=.25 /></linearGradient>
+<radialGradient id=bR cx=35% cy=30%><stop offset=0 stop-color=#e8665a /><stop offset=.5 stop-color=#a3211f /><stop offset=1 stop-color=#5e0f0e /></radialGradient>
+<radialGradient id=bG cx=35% cy=30%><stop offset=0 stop-color=#fff0b8 /><stop offset=.5 stop-color=#d6aa4c /><stop offset=1 stop-color=#7c561c /></radialGradient>
+<radialGradient id=bS cx=35% cy=30%><stop offset=0 stop-color=#ffffff /><stop offset=.5 stop-color=#d8d2c2 /><stop offset=1 stop-color=#8a8270 /></radialGradient>
+<!-- cờ -->
+<pattern id=dg width=9 height=9 patternUnits=userSpaceOnUse><rect width=9 height=9 fill=#3f6340 /><circle cx=4.5 cy=4.5 r=1.4 fill=#e9dcb6 /></pattern>
+<pattern id=dr width=10 height=10 patternUnits=userSpaceOnUse patternTransform=rotate(-55)><rect width=10 height=10 fill=#8e1f1d /><rect width=10 height=3 fill=#e9d2b0 /></pattern>
+<!-- giấy gói quà -->
+<pattern id=gs1 width=10 height=10 patternUnits=userSpaceOnUse patternTransform=rotate(45)><rect width=10 height=10 fill=#efe2c2 /><rect width=4 height=10 fill=#9e1c1c /></pattern>
+<pattern id=gs2 width=8 height=8 patternUnits=userSpaceOnUse><rect width=8 height=8 fill=#3f6340 /><circle cx=4 cy=4 r=1.3 fill=#efe2c2 /></pattern>
+<pattern id=gs3 width=10 height=10 patternUnits=userSpaceOnUse><rect width=10 height=10 fill=#7e1a1a /><path d="M5 2L8 5L5 8L2 5Z" fill=#d6aa4c opacity=.85 /></pattern>
+<pattern id=gs4 width=12 height=12 patternUnits=userSpaceOnUse><rect width=12 height=12 fill=#c99a3b /><rect y=5 width=12 height=2 fill=#8e1f1d opacity=.6 /><rect x=5 width=2 height=12 fill=#2f5a3a opacity=.6 /></pattern>
+<!-- vớ len -->
+<pattern id=kn width=4 height=4 patternUnits=userSpaceOnUse><path d="M0 .5L2 3.5L4 .5" fill=none stroke=#fff stroke-opacity=.13 stroke-width=.8 /></pattern>
+<path id=skp d="M-13 12H13V44Q13 52 21 54L29 56Q40 59 39.5 69Q39 79 28 79H-1Q-14 79-14 66Z" />
+<clipPath id=skc><use href=#skp /></clipPath>
 <path id=sp d="M0-6Q0 0 6 0Q0 0 0 6Q0 0-6 0Q0 0 0-6Z" fill=#fff />
 <g id=sk>
-<rect x=-9 y=-9 width=17 height=16 rx=1 fill=#fbf3dc transform=rotate(-9) /><path d="M-6-4H5" stroke=#c33 />
-<path d="M-13 10H13V46Q13 55 22 57Q38 61 38 70Q38 78 28 78H-4Q-13 78 -13 68Z" fill=var(--c) />
-<rect x=-13 y=25 width=26 height=5 fill=#fff opacity=.45 />
-<ellipse cx=-5 cy=69 rx=7 ry=7 fill=#fff opacity=.85 /><ellipse cx=29 cy=70 rx=8 ry=8 fill=#fff opacity=.85 />
-<rect x=-16 y=0 width=32 height=13 rx=4 fill=#fff />
-<path d="M-6 1Q0-14 6 1" stroke=#e9c46a stroke-width=2 fill=none />
+<path d="M-6 3Q0-13 6 3" stroke=#c9a24a stroke-width=2 fill=none />
+<g transform=rotate(-8)><rect x=-10 y=-9 width=19 height=14 fill=#f5ead0 stroke=#b89a5e stroke-width=.7 /><path d="M-10-9L-.5-2L9-9" fill=none stroke=#b89a5e stroke-width=.7 /><circle cx=-.5 cy=-1 r=2.6 fill=#9e1c1c /></g>
+<use href=#skp style="fill:var(--c)" />
+<g clip-path=url(#skc) style="fill:var(--p);stroke:var(--p)">
+<path d="M-14 61Q-1 59 2 80H-15Z" stroke=none />
+<path d="M30 53Q25 66 32 80H42V53Z" stroke=none />
+<path d="M-13 22l4.3 5 4.3-5 4.3 5 4.3-5 4.3 5 4.3-5" fill=none stroke-width=1.8 />
+<path d="M-13 49l4.3-5 4.3 5 4.3-5 4.3 5 4.3-5 4.3 5" fill=none stroke-width=1.8 />
+<circle cx=-8 cy=31 r=1.2 stroke=none /><circle cx=8 cy=31 r=1.2 stroke=none />
+<path d="M0 31v10M-5 36h10M-3.5 32.5l7 7M3.5 32.5l-7 7" fill=none stroke-width=1.2 stroke-linecap=round />
+<path d="M8 64l3 3-3 3-3-3ZM18 64l3 3-3 3-3-3Z" stroke=none />
+</g>
+<use href=#skp fill=url(#kn) />
+<use href=#skp fill=url(#sks) />
+<use href=#skp fill=none stroke=#0004 stroke-width=.8 />
+<rect x=-16 y=1 width=32 height=14 rx=3 style="fill:var(--f)" />
+<path d="M-12 3.5v9M-8 3.5v9M-4 3.5v9M0 3.5v9M4 3.5v9M8 3.5v9M12 3.5v9" stroke=#0002 stroke-width=1.3 />
+<rect x=-16 y=1 width=32 height=14 rx=3 fill=url(#sks) />
 <rect x=-22 y=-16 width=66 height=100 fill=#0000 />
 </g>
 </defs>
 <g id=bg></g>
-<g fill=#8d8d3a opacity=.16><path d="M0 560L40 535L95 560V615L40 640L0 615Z" /><path d="M420 520L500 500V650L440 690L395 640Z" /><path d="M55 690L110 670L150 700L135 760L75 770L45 730Z" /></g>
-<g class=ss transform="translate(450 14)"><path d="M0 0L55-27" stroke=#9fd3ff stroke-width=2 stroke-linecap=round opacity=.7 /><circle r=3 fill=#fff /></g>
-<text x=250 y=96 text-anchor=middle font-size=38 font-style=italic fill=#f6e7b4 style="letter-spacing:1px">Merry Christmas</text>
+<g class=ss transform="translate(450 14)"><path d="M0 0L55-27" stroke=#e9d9b0 stroke-width=2 stroke-linecap=round opacity=.6 /><circle r=3 fill=#fff /></g>
+<text x=250 y=94 text-anchor=middle font-size=42 font-style=italic fill=url(#gold) style="letter-spacing:1px">Merry Christmas</text>
+<g fill=none stroke=#c9a24a stroke-width=1.3 stroke-linecap=round opacity=.9>
+<path d="M150 116H226M274 116H350" /><path d="M226 116q8-9 15-2q-6 5-1 8M274 116q-8-9-15-2q6 5 1 8" />
+<path d="M250 108l7 8-7 8-7-8Z" fill=#a3211f stroke=none /><circle cx=142 cy=116 r=2 fill=#c9a24a stroke=none /><circle cx=358 cy=116 r=2 fill=#c9a24a stroke=none />
+</g>
 <g id=bn></g>
-<ellipse cx=262 cy=470 rx=170 ry=290 fill=url(#gl) />
-<ellipse cx=250 cy=746 rx=165 ry=14 fill=#d9d79a opacity=.72 />
-<path d="M232 630H284V740H232Z" fill=#c79a72 /><path d="M262 630H284V740H262Z" fill=#a97d57 opacity=.5 />
+<ellipse cx=258 cy=480 rx=175 ry=290 fill=url(#gl) />
 <g id=tr></g>
-<g id=sa></g>
-<g transform="translate(262 708)"><rect width=92 height=48 rx=3 fill=#1f7a56 /><rect x=-3 width=98 height=13 rx=2 fill=#27936a /><rect x=40 width=12 height=48 fill=#c8372d /><ellipse cx=35 cy=-6 rx=14 ry=8 fill=#d83c31 transform="rotate(-22 35 -6)" /><ellipse cx=57 cy=-6 rx=14 ry=8 fill=#d83c31 transform="rotate(22 57 -6)" /><circle cx=46 cy=-3 r=5 fill=#b82a22 /></g>
-<g transform="translate(186 526)"><g class="k c" id=k0 style="--x:-46px;--y:196px;--r:87deg;--c:#d6323a" onclick=dr(0)><use href=#sk /></g></g>
-<g transform="translate(320 470)"><g class="k c" id=k1 style="--x:120px;--y:252px;--r:94deg;--c:#eab43e" onclick=dr(1)><use href=#sk /></g></g>
-<g class=pp id=p0 transform="translate(142 722) rotate(-9)" onclick=op(0,this)><g class=pi><circle r=32 fill=#ffe9a0 opacity=.2 /><rect x=-20 y=-14 width=40 height=28 rx=2 fill=#fbf3dc stroke=#d9c58f /><path d="M-13-5H13M-13 1H13M-13 7H3" stroke=#c9b27a stroke-width=1.4 /><circle cx=12 cy=7 r=5 fill=#cf3a30 /></g></g>
-<g class=pp id=p1 transform="translate(442 722) rotate(8)" onclick=op(1,this)><g class=pi><circle r=32 fill=#ffe9a0 opacity=.2 /><rect x=-20 y=-14 width=40 height=28 rx=2 fill=#fbf3dc stroke=#d9c58f /><path d="M-13-5H13M-13 1H13M-13 7H3" stroke=#c9b27a stroke-width=1.4 /><circle cx=12 cy=7 r=5 fill=#cf3a30 /></g></g>
+<g id=gf></g>
+<g transform="translate(186 526)"><g class="k c" id=k0 style="--x:-46px;--y:196px;--r:87deg;--c:#9e1c1c;--p:#f1e4c4;--f:#f4ead2" onclick=dr(0)><use href=#sk /></g></g>
+<g transform="translate(320 470)"><g class="k c" id=k1 style="--x:120px;--y:252px;--r:94deg;--c:#efe2c2;--p:#9e1c1c;--f:#2f5a3a" onclick=dr(1)><use href=#sk /></g></g>
+<g class=pp id=p0 transform="translate(142 722) rotate(-9)" onclick=op(0,this)><g class=pi><use href=#ev /></g></g>
+<g class=pp id=p1 transform="translate(442 722) rotate(8)" onclick=op(1,this)><g class=pi><use href=#ev /></g></g>
 <g id=sn></g>
-<text id=h x=250 y=788 text-anchor=middle font-size=17 fill=#f6e7b4 style="letter-spacing:1px">CHẠM VÀO CHIẾC VỚ ĐỂ NHẬN QUÀ 🧦</text>
+<text id=h x=250 y=788 text-anchor=middle font-size=17 fill=#efe0b8 style="letter-spacing:1px">CHẠM VÀO CHIẾC VỚ ĐỂ NHẬN QUÀ 🧦</text>
+<defs><g id=ev>
+<circle r=31 fill=#ffdf94 opacity=.22 />
+<rect x=-20 y=-14 width=40 height=28 rx=1.5 fill=#f5ead0 stroke=#b89a5e />
+<path d="M-20-14L0 2L20-14M-20 14L-5 0M20 14L5 0" fill=none stroke=#b89a5e stroke-width=.9 />
+<rect x=9 y=-11 width=8 height=9 fill=#9e1c1c stroke=#fff stroke-width=1 stroke-dasharray="1.2 1" />
+<circle cy=2 r=5.2 fill=#9e1c1c /><circle cy=2 r=3.2 fill=none stroke=#d0574a stroke-width=.8 />
+</g></defs>
 </svg>
-<div id=o onclick=cl()><div id=n><h2 id=a></h2><p id=w></p><small>chạm để đóng</small></div></div>
+<div id=o onclick=cl()><div id=n><i class="cn c1"></i><i class="cn c2"></i><i class=pm></i><i class=st></i><h2 id=a></h2><i class=dv></i><p id=w></p><small>chạm để đóng</small></div></div>
 <script>
 // ====== LỜI CHÚC: sửa nội dung ở đây ======
 const W=[
@@ -88,36 +133,81 @@ const W=[
 ];
 // ==========================================
 const $=i=>document.getElementById(i),R=Math.random,C=256;
+let S=7;const Q=()=>(S=S*16807%2147483647)/2147483647; // ngẫu nhiên cố định
 let s='',i;
 for(i=0;i<75;i++)s+=`<circle class=t cx=${R()*500|0} cy=${R()*750|0} r=${.4+R()*1} fill=#fff style="animation-duration:${2+R()*3}s;animation-delay:-${R()*4}s" />`;
-[[275,140],[62,235],[128,338],[55,483],[322,378],[200,688],[385,590],[246,722],[430,120],[110,120]].map(([x,y],j)=>s+=`<use href=#sp x=${x} y=${y} class=t style="animation-delay:-${j*.7}s" />`);
+[[275,150],[62,235],[128,338],[55,483],[400,390],[60,640],[450,600],[430,140],[100,140]].map(([x,y],j)=>s+=`<use href=#sp x=${x} y=${y} class=t style="animation-delay:-${j*.7}s" />`);
 $('bg').innerHTML=s;
 // dây cờ
-function B(x0,y0,cx,cy,x1,y1,n){let o=`<path d="M${x0} ${y0}Q${cx} ${cy} ${x1} ${y1}" stroke=#e8dfb5 fill=none stroke-width=1.2 opacity=.85 />`;
+function B(x0,y0,cx,cy,x1,y1,n){let o=`<path d="M${x0} ${y0}Q${cx} ${cy} ${x1} ${y1}" stroke=#c9a24a fill=none stroke-width=1.2 opacity=.85 />`;
 for(let k=0;k<n;k++){let t=(k+.5)/n,u=1-t,x=u*u*x0+2*u*t*cx+t*t*x1,y=u*u*y0+2*u*t*cy+t*t*y1,a=Math.atan2(2*u*(cy-y0)+2*t*(y1-cy),2*u*(cx-x0)+2*t*(x1-cx))*57.3;
-o+=`<path d="M-15 0H15L0 46Z" fill=url(#${k%2?'dr':'dg'}) transform="translate(${x} ${y}) rotate(${a})" />`}return o}
-$('bn').innerHTML=B(-10,176,240,218,510,132,13)+B(-10,198,250,290,510,262,13);
+o+=`<path d="M-15 0H15L0 46Z" fill=url(#${k%2?'dr':'dg'}) stroke=#0003 stroke-width=.6 transform="translate(${x} ${y}) rotate(${a})" />`}return o}
+$('bn').innerHTML=B(-10,186,240,228,510,142,13)+B(-10,208,250,300,510,272,13);
 // cây thông
-const L=[[352,432,54,3],[398,495,86,4],[448,558,114,5],[502,622,142,6],[560,656,140,6]];
-function T(t,b,w,n){let d=`M${C} ${t}Q${C+w*.3} ${t+(b-t)*.5} ${C+w} ${b}`;
-for(let j=1;j<=n;j++)d+=`Q${C+w-2*w*(j-.5)/n} ${b-24} ${C+w-2*w*j/n} ${b+(j%2?6:-2)}`;
-return d+`Q${C-w*.3} ${t+(b-t)*.5} ${C} ${t}Z`}
-s=`<path d="M150 640L${C} 600L362 640L${C} 670Z" fill=#e8c68f opacity=.8 />`;
-L.slice().reverse().map(([t,b,w,n])=>s+=`<path d="${T(t,b,w,n)}" fill=url(#tg) stroke=#14552f stroke-width=1.2 stroke-linejoin=round />`);
-L.map(([t,b,w],j)=>{let y0=t+(b-t)*.6,xa=C-w*.58,xb=C+w*.58,m=3+j;
-s+=`<path d="M${xa} ${y0}Q${C} ${y0+38} ${xb} ${y0}" stroke=#0d3a20 fill=none opacity=.5 />`;
-for(let k=0;k<m;k++){let q=(k+.5)/m,u=1-q,x=u*u*xa+2*u*q*C+q*q*xb,y=u*u*y0+2*u*q*(y0+38)+q*q*y0;
-s+=k%2?`<path d="M${x} ${y}v6" stroke=#d9c37a /><circle cx=${x} cy=${y+10} r=4.6 fill=#d4322c /><circle cx=${x-1.5} cy=${y+8.5} r=1.2 fill=#fff opacity=.8 />`
-:`<circle class=t cx=${x} cy=${y+1} r=8 fill=#ffe9a0 opacity=.3 style="animation-delay:-${R()*3}s" /><circle cx=${x} cy=${y+1} r=2.8 fill=#fff4c2 />`}});
-let p='';for(i=0;i<10;i++){let a=i*Math.PI/5-Math.PI/2,r=i%2?12:28;p+=`${C+r*Math.cos(a)} ${330+r*Math.sin(a)} `}
-s+=`<circle cx=${C} cy=330 r=48 fill=url(#gl) /><polygon points="${p}" fill=#ffd96b stroke=#ffd96b stroke-width=5 stroke-linejoin=round />`;
+const L=[[352,440,60,4],[398,505,92,5],[446,568,122,6],[498,628,148,7],[552,672,162,8]];
+function T(t,b,w,n,dy){let d=`M${C} ${t+dy}Q${C+w*.32} ${t+(b-t)*.55+dy} ${C+w} ${b+dy}`;
+for(let j=1;j<=n;j++){let p=C+w-2*w*(j-1)/n,q=C+w-2*w*j/n;d+=`Q${(p+q)/2} ${b-12+dy} ${q} ${b+(j%2?7:0)+dy}`}
+return d+`Q${C-w*.32} ${t+(b-t)*.55+dy} ${C} ${t+dy}Z`}
+s=`<ellipse cx=${C} cy=744 rx=170 ry=16 fill=#e9dcb8 opacity=.92 /><ellipse cx=${C} cy=744 rx=163 ry=12.5 fill=none stroke=#9e1c1c stroke-width=2.5 stroke-dasharray="1 5" stroke-linecap=round /><ellipse cx=${C} cy=744 rx=170 ry=16 fill=none stroke=#9e1c1c stroke-width=2 />`;
+s+=`<rect x=244 y=640 width=24 height=100 fill=url(#trk) />`;
+const BC=['bR','bG','bS'];
+for(let j=L.length-1;j>=0;j--){let[t,b,w,n]=L[j];
+s+=`<path d="${T(t,b,w,n,3)}" fill=#132a17 />`;
+s+=`<path d="${T(t,b,w,n,0)}" fill=url(#tg) stroke=#10291a stroke-width=.8 stroke-linejoin=round />`;
+// lá kim
+let lt='',dk='';for(let m=0;m<w*.55;m++){let y=t+8+Q()*(b-t-12),hw=w*(y-t)/(b-t)*.9,x=C+(Q()*2-1)*hw,l=5+Q()*5,r=x>C?1:-1,seg=`M${x.toFixed(1)} ${y.toFixed(1)}l${(r*l*.55).toFixed(1)} ${(l*.8).toFixed(1)}`;
+(Q()<(x<C?.7:.3)?(lt+=seg):(dk+=seg))}
+s+=`<path d="${lt}" stroke=#78a463 stroke-width=1 stroke-linecap=round opacity=.55 /><path d="${dk}" stroke=#0f2414 stroke-width=1 stroke-linecap=round opacity=.55 />`;
+// dây kim tuyến + châu + đèn
+let y0=t+(b-t)*.7,f=w*(.7)*.85,xa=C-f,xb=C+f,cy=y0+28,m=2+j;
+s+=`<path d="M${xa} ${y0}Q${C} ${cy} ${xb} ${y0}" stroke=#8a6a2a fill=none stroke-width=1 opacity=.6 /><path d="M${xa} ${y0}Q${C} ${cy} ${xb} ${y0}" stroke=#e2c06a fill=none stroke-width=2.8 stroke-linecap=round stroke-dasharray="0 5.5" />`;
+const P=q=>{let u=1-q;return[u*u*xa+2*u*q*C+q*q*xb,u*u*y0+2*u*q*cy+q*q*y0]};
+for(let k=0;k<m;k++){let[x,y]=P((k+.5)/m),r=5+j*.35,g=BC[(k+j)%3];
+s+=`<path d="M${x} ${y}v5" stroke=#c9a24a stroke-width=.8 /><rect x=${x-1.8} y=${y+4} width=3.6 height=2.6 fill=#c9a24a /><circle cx=${x} cy=${y+6.5+r} r=${r} fill=url(#${g}) />`}
+for(let k=1;k<m;k++){let[x,y]=P(k/m);
+s+=`<circle class=t cx=${x} cy=${y-3} r=7 fill=#ffd98a opacity=.35 style="animation-delay:-${(Q()*3).toFixed(2)}s" /><circle cx=${x} cy=${y-3} r=2.4 fill=#fff3c4 />`}
+if(j>0)s+=`<path d="${T(...L[j-1],9)}" fill=#000 opacity=.28 />`}
+// ngôi sao
+let p='',p2='';for(i=0;i<10;i++){let a=i*Math.PI/5-Math.PI/2,r=i%2?11:27,r2=i%2?5:12;p+=`${C+r*Math.cos(a)} ${330+r*Math.sin(a)} `;p2+=`${C+r2*Math.cos(a)} ${328+r2*Math.sin(a)} `}
+s+=`<circle class=t cx=${C} cy=330 r=50 fill=url(#gl) /><polygon points="${p}" fill=url(#gold) stroke=#a8782a stroke-width=1.5 stroke-linejoin=round /><polygon points="${p2}" fill=#fff6d0 opacity=.55 />`;
 $('tr').innerHTML=s;
+// hộp quà
+function G(x,y,w,h,pt,rb){let c=x+w/2;return`<g>
+<rect x=${x} y=${y+8} width=${w} height=${h-8} fill=url(#${pt}) /><rect x=${x} y=${y+8} width=${w} height=${h-8} fill=url(#gsh) />
+<rect x=${c-4} y=${y+8} width=8 height=${h-8} fill=${rb} /><rect x=${c-4} y=${y+8} width=8 height=${h-8} fill=url(#gsh) />
+<rect x=${x-3} y=${y} width=${w+6} height=10 rx=1.5 fill=url(#${pt}) /><rect x=${x-3} y=${y} width=${w+6} height=10 rx=1.5 fill=#fff opacity=.08 /><rect x=${x} y=${y+10} width=${w} height=2.5 fill=#000 opacity=.25 />
+<rect x=${c-4} y=${y} width=8 height=10 fill=${rb} />
+<path d="M${c} ${y}C${c-17} ${y-15} ${c-22} ${y+3} ${c} ${y}ZM${c} ${y}C${c+17} ${y-15} ${c+22} ${y+3} ${c} ${y}Z" fill=${rb} stroke=#0004 stroke-width=.8 />
+<path d="M${c} ${y}l-7 12h4ZM${c} ${y}l7 12h-4Z" fill=${rb} stroke=#0003 stroke-width=.6 /><circle cx=${c} cy=${y} r=3.6 fill=${rb} stroke=#0004 stroke-width=.8 /></g>`}
+$('gf').innerHTML=G(184,690,62,58,'gs1','#2f5a3a')+G(270,698,76,50,'gs3','#d6aa4c')+G(288,671,40,27,'gs4','#9e1c1c')+G(228,718,46,32,'gs2','#9e1c1c');
 // tuyết
 s='';for(i=0;i<26;i++)s+=`<circle class=n cx=${R()*500|0} cy=-10 r=${1+R()*1.8} fill=#fff opacity=${.35+R()*.4} style="animation-duration:${9+R()*10}s;animation-delay:-${R()*18}s" />`;
 $('sn').innerHTML=s;
+// trang trí thư: tem, dấu bưu điện, cành thông góc, hoa văn
+const X='xmlns="http://www.w3.org/2000/svg"',q=c=>document.querySelector('#n .'+c);
+s=`<svg ${X} viewBox="0 0 62 74"><rect width=62 height=74 fill=#fffaf0 />`;
+for(i=3.5;i<62;i+=7)s+=`<circle cx=${i} r=2.6 fill=#f5ead0 /><circle cx=${i} cy=74 r=2.6 fill=#f5ead0 />`;
+for(i=3.5;i<74;i+=7)s+=`<circle cy=${i} r=2.6 fill=#f5ead0 /><circle cx=62 cy=${i} r=2.6 fill=#f5ead0 />`;
+s+=`<rect x=6 y=6 width=50 height=62 fill=#8e1f1d /><rect x=9 y=9 width=44 height=56 fill=none stroke=#e9cf8f stroke-width=.8 />
+<path d="M31 18L41 32H35L44 45H18L27 32H21Z" fill=#2f5a3a /><rect x=29 y=45 width=4 height=5 fill=#7a5232 /><circle cx=31 cy=17 r=2.4 fill=#e9cf8f />
+<circle cx=26 cy=33 r=1.4 fill=#e9cf8f /><circle cx=35 cy=39 r=1.4 fill=#e9cf8f /><circle cx=28 cy=41 r=1.2 fill=#f5ead0 />
+<text x=31 y=60 text-anchor=middle font-size=8 fill=#f5ead0 font-family=serif style="letter-spacing:1.5px">NOEL</text><text x=12 y=16 font-size=6 fill=#e9cf8f font-family=serif>2026</text></svg>`;
+q('st').innerHTML=s;
+q('pm').innerHTML=`<svg ${X} viewBox="0 0 120 60" fill=none stroke=#4b3a2e><circle cx=30 cy=30 r=25 stroke-width=1.6 /><circle cx=30 cy=30 r=17.5 stroke-width=.8 />
+<path id=pmc d="M30 30m-21 0a21 21 0 1 1 42 0a21 21 0 1 1-42 0" stroke=none /><text font-size=5.4 fill=#4b3a2e stroke=none font-family=serif style="letter-spacing:.6px"><textPath href=#pmc>GIÁNG SINH ✦ BƯU ĐIỆN ✦ 2026 ✦</textPath></text>
+<text x=30 y=31 text-anchor=middle font-size=11 fill=#4b3a2e stroke=none font-family=serif font-weight=bold>24</text><text x=30 y=40 text-anchor=middle font-size=7 fill=#4b3a2e stroke=none font-family=serif>XII</text>
+<path d="M58 20q7.5-5 15 0t15 0t15 0t15 0M58 27q7.5-5 15 0t15 0t15 0t15 0M58 34q7.5-5 15 0t15 0t15 0t15 0M58 41q7.5-5 15 0t15 0t15 0t15 0" stroke-width=1.3 /></svg>`;
+s=`<svg ${X} viewBox="0 0 80 60"><path d="M2 8Q32 14 70 6" stroke=#5a3b22 stroke-width=1.6 fill=none />`;
+let nd='';for(i=0;i<26;i++){let t=i/25,x=2+68*t,y=8+6*Math.sin(t*Math.PI)-2*t;nd+=`M${x.toFixed(1)} ${y.toFixed(1)}l${(3+Q()*3).toFixed(1)} ${i%2?-6:6}`}
+s+=`<path d="${nd}" stroke=#2f5a3a stroke-width=1.3 stroke-linecap=round fill=none /><path d="${nd}" stroke=#5a8a4c stroke-width=.6 stroke-linecap=round fill=none transform="translate(1 .5)" />
+<g transform="translate(14 14) rotate(35)"><path d="M0 0C4-5 8-2 10-6C11-2 15-4 20 0C15 4 11 2 10 6C8 2 4 5 0 0Z" fill=#2f5a3a /><path d="M1 0H19" stroke=#5a8a4c stroke-width=.6 /></g>
+<g transform="translate(14 14) rotate(95)"><path d="M0 0C4-5 8-2 10-6C11-2 15-4 20 0C15 4 11 2 10 6C8 2 4 5 0 0Z" fill=#3f6340 /><path d="M1 0H19" stroke=#5a8a4c stroke-width=.6 /></g>
+<circle cx=12 cy=13 r=3.3 fill=#a3211f /><circle cx=17.5 cy=11 r=3 fill=#a3211f /><circle cx=15.5 cy=17 r=3 fill=#8e1f1d /><circle cx=11 cy=12 r=1 fill=#fff opacity=.7 /><circle cx=16.6 cy=10 r=.9 fill=#fff opacity=.7 /></svg>`;
+q('c1').innerHTML=q('c2').innerHTML=s;
+q('dv').innerHTML=`<svg ${X} viewBox="0 0 150 16" fill=none stroke=#c9a24a stroke-width=1.1 stroke-linecap=round><path d="M6 8H58M92 8H144" /><path d="M58 8q6-7 11-1M92 8q-6-7-11-1" /><path d="M75 2l6 6-6 6-6-6Z" fill=#a3211f stroke=none /><circle cx=3 cy=8 r=1.6 fill=#c9a24a stroke=none /><circle cx=147 cy=8 r=1.6 fill=#c9a24a stroke=none /></svg>`;
 // tương tác
 const h=$('h'),d=[0,0];
-function dr(k){let g=$('k'+k);if(g.classList.contains('f'))return;g.classList.add('f');setTimeout(()=>{$('p'+k).classList.add('o');h.textContent='CHẠM VÀO MẢNH GIẤY ✉'},1300)}
+function dr(k){let g=$('k'+k);if(g.classList.contains('f'))return;g.classList.add('f');setTimeout(()=>{$('p'+k).classList.add('o');h.textContent='CHẠM VÀO LÁ THƯ ✉'},1300)}
 function op(k,e){let r=e.getBoundingClientRect(),n=$('n'),o=$('o');
 n.style.setProperty('--t',`translate(${r.x+r.width/2-innerWidth/2}px,${r.y+r.height/2-innerHeight/2}px) scale(.1) rotate(-12deg)`);
 $('a').textContent=W[k][0];$('w').textContent=W[k][1];
